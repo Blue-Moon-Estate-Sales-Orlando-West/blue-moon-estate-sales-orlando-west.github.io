@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Disney Pin Collection | Blue Moon Estate Sales</title>
-<meta name="description" content="A single owner's Disney pin collection in 14 lots, sold by written offer. Blue Moon Estate Sales Orlando West.">
+<meta name="description" content="A single owner's Disney pin collection in 14 lots, now sold. Blue Moon Estate Sales Orlando West.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Disney Pin Collection">
-<meta property="og:description" content="14 lots, sold by written offer. Blue Moon Estate Sales Orlando West.">
+<meta property="og:description" content="14 lots, now sold. Blue Moon Estate Sales Orlando West.">
 <meta property="og:url" content="https://blue-moon-estate-sales-orlando-west.github.io/pins/">
 <meta property="og:image" content="https://blue-moon-estate-sales-orlando-west.github.io/pins/preview.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -104,24 +104,16 @@ footer{padding:20px 0 48px;color:var(--muted);font-size:.9rem}
 <div class="brandband"><div class="wrap"><img src="logo.png" alt="Blue Moon Estate Sales"><div class="loc">Orlando<br>West</div></div></div>
 <div class="wrap">
 <header>
-  <p class="kicker">By written offer</p>
-  <h1>Disney Pin Collection: Lots for Written Offer</h1>
-  <p class="lede">A single owner's collection, sorted into 14 lots as it was stored. Look through the photos and contents of each lot, then make a written offer on any lot, several lots, or the whole collection.</p>
+  <p class="kicker">Sold</p>
+  <h1>Disney Pin Collection: Sold</h1>
+  <p class="lede">This collection has sold as a whole, so we are no longer taking offers and there is no viewing on Dec 16. Thank you to everyone who looked through the lots. The photos stay up below for reference.</p>
   <div class="stats" id="stats"></div>
-  <a class="btn" id="formTop" href="#" target="_blank" rel="noopener">Make a written offer</a>
-  <div class="how">
-    <p>Each lot shows its ask. Offers below the ask are welcome. We may accept, counter or decline any offer. If two offers on a lot match, the one covering more of the collection wins. If they still match, we draw a name. There is no second round of offers.</p>
-    <p>Payment is by cash or credit, in full before any pins leave, and Florida sales tax is added unless you give us a resale or tax-exempt certificate. We'll confirm pickup with you.</p>
-    <p>Every lot has photos here, so viewing is optional. Lot 13, the loose everyday pins, is shown in sample shots of the boxes as they sit, so a viewing or video call is the best way to see more of it. To view, pick a time on the offer form on Wednesday, Dec 16, 10 AM to 1 PM, in person or by video call, and tell us which lots you plan to offer on. We confirm each viewing and send the address once it's confirmed. If you're offering on several lots or the whole collection and need another day, ask us. Offers are due by noon Friday, Dec 18.</p>
-    <p>Photos were taken during inventory. Item numbers match the full lot list, which we can send on request.</p>
-  </div>
 </header>
 <nav class="chips" aria-label="Lots"><div class="chiprow" id="chips"></div>
   <div class="legend"><span><span class="tag h">Highlight</span>standout piece</span><span><span class="tag f">Fantasy</span>unofficial, not made by Disney</span></div>
 </nav>
 <main id="lots"></main>
 <footer>
-  <p><a class="btn" id="formBottom" href="#" target="_blank" rel="noopener">Make a written offer</a></p>
   <h3 class="terms-h">Sale terms</h3>
   <p>All lots are sold as is, where is, with no warranties. Descriptions, counts and the fantasy labels are our best judgment from inventory, so please inspect before you offer. Blue Moon may accept, counter or decline any offer, and may withdraw a lot before acceptance. This is a private sale by written offer, not an auction. Not affiliated with or endorsed by Disney.</p>
   <p>Offers are before sales tax. Florida sales tax is added to accepted offers. If you have a Florida resale or tax-exempt certificate, we will need a copy before payment.</p>
@@ -135,7 +127,7 @@ footer{padding:20px 0 48px;color:var(--muted);font-size:.9rem}
 </div>
 <script>
 const FORM='https://docs.google.com/forms/d/e/1FAIpQLScmFaBZ1D4Yv82JYMlsTiZsXmwOTH-BMC2Gk3mCgkGOzaiLsw/viewform';
-document.getElementById('formTop').href=FORM;document.getElementById('formBottom').href=FORM;
+
 const $=(t,a={},...k)=>{const e=document.createElement(t);for(const[x,v]of Object.entries(a)){if(x==='text')e.textContent=v;else if(x==='html')e.innerHTML=v;else e.setAttribute(x,v)}k.forEach(c=>c&&e.append(c));return e};
 const usd=n=>'$'+n.toLocaleString('en-US');
 const TAGN={h:'Highlight',f:'Fantasy'};
